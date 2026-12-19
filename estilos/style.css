@@ -1,6 +1,46 @@
+/* Variáveis globais */
+
 :root {
     --color-canvas: #f7f0e5;
     --color-paper: #fffaf2;
     --color-paper-deep: #eee2d0;
     --color-ink: #2d211b;
+    --color-muted: #75665b;
+    --color-terracotta: #b94d2c;
+    --color-terracotta-dark: #923b22;
+    --color-sun: #e4a747;
+    --color-leaf: #405b46;
+    --color-leaf-dark: #2e4635;
+    --color-line: #e4d7c5;
+    --color-white: #ffffff;
+
+    --font-display: "Fraunces", Georgia, serif;
+    --font-body: "Manrope", Arial, sans-serif;
+
+    --container: 1180px;
+    --page-gutter: 22px;
+    --radius-card: 18px;
+    --shadow-soft: 0 18px 45px rgb(56 34 18 / 10%);
+}
+
+/* Reset e configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    min-width: 320px;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
 }
