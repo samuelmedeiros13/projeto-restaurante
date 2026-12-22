@@ -1205,3 +1205,20 @@ h1 em, h2 em {
         animation-iteration-count: 1 !important;
     }
 }
+
+/* Destaque de promoção no cardápio */
+
+.menu-card-content > .promo-highlight {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    padding: 10px 12px;
+    border: 2px dashed var(--color-terracotta);
+    border-radius: 12px;
+    background: #fde7b8;
+    color: var(--color-terracotta-dark);
+    font-size: 0.82rem;
+    font-weight: 800;
+    line-height: 1.4;
+}
