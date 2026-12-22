@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sol de Dendê | Cozinha da Bahia na Barra</title>
+
+    <link rel="shortcut icon" href="imagens/favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/style.css">
+    <script src="script/main.js" defer></script>
+</head>
+<body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+    <div class="topbar">
+        <p>Um encontro de sabores baianos na Barra, Salvador.</p>
+        <span>Atendimento presencial · Não fazemos delivery</span>
+    </div>
+
+    <header class="site-header">
+        <a href="#inicio" class="brand" aria-label="Sol de Dendê - página inicial">
+            <span class="brand-symbol" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img">
+                    <circle cx="24" cy="24" r="8" fill="currentColor" />
+                    <path d="M24 3v7M24 38v7M3 24h7M38 24h7M9.15 9.15l5 5m19.7 19.7 5 5m0-29.7-5 5m-19.7 19.7-5 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                </svg>
+            </span>
+            <span class="brand-copy">
+                <strong>Sol de Dendê</strong>
+                <small>Cozinha da Bahia</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu de navegação" aria-controls="navegacao-principal" aria-expanded="false">
+            <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+            <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+        </button>
+
+        <nav class="site-nav" id="navegacao-principal" aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#nossa-cozinha">Nossa cozinha</a>
+            <a href="#visite">Visite-nos</a>
+            <a class="nav-cta" href="#redes-sociais">Redes sociais</a>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+        <section class="hero section-wrap" id="inicio" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> SABOR DA BAHIA · BARRA, SALVADOR</p>
+                <h1 id="hero-title">O sabor da Bahia tem <em>lugar à mesa.</em></h1>
+                <p class="hero-text">Carne de sol na manteiga de garrafa, receitas cheias de personalidade e bons encontros a cada visita.</p>
+                <div class="hero-actions">
+                    <a href="#cardapio" class="button button-primary">Conheça o cardápio <span aria-hidden="true">→</span>
+                    </a>
+                    <a href="#visite" class="text-link">Como chegar <span aria-hidden="true">↗</span></a>
+                </div>
+
+                <div class="hero-note">
+                    <span class="note-icon" aria-hidden="true">✳</span>
+                    <p><strong>Feito para saborear sem pressa.</strong><br>Uma experiência presencial no coração da Barra.</p>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="imagens/01-A-carne-do-sol.jpg" alt="Porção de carne de sol brasileira com ervas e acompanhamentos em uma travessa de madeira">
+                <div class="hero-stamp">
+                    <span>ESPECIALIDADE</span>
+                    <strong>Carne de sol <br>da casa</strong>
+                    <span class="stamp-sun" aria-hidden="true">✳</span>
+                </div>
+                <span class="hero-caption">Tradição nordestina, alma baiana.</span>
+            </div>
+        </section>
+
+        <section class="menu-section" id="cardapio" aria-labelledby="menu-title">
+            <div class="section-wrap">
+                <div class="section-heading menu-heading">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-line"></span>ESCOLHA SEU PRÓXIMO SABOR</p>
+                        <h2 id="menu-title">Cardápio <em>da casa</em></h2>
+                        <p class="section-intro">Do primeiro petisco ao último gole, tem sempre um bom motivo para ficar mais um pouco.</p>
+                    </div>
+                    <p class="menu-aside">Receita para dividir. <br> Memórias para levar.</p>
+                </div>
+
+                <div class="menu-filters" role="group" aria-label="Filtra itens do cardápio">
+                    <button class="filter-button is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+
+                    <button class="filter-button" type="button" data-filter="petiscos" aria-pressed="false">Petiscos</button>
+
+                    <button class="filter-button" type="button" data-filter="principais" aria-pressed="false">Pratos principais</button>
+
+                    <button class="filter-button" type="button" data-filter="acompanhamentos" aria-pressed="false">Acompanhamentos</button>
+                    
+                    <button class="filter-button" type="button" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+                    
+                    <button class="filter-button" type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
+                    
+                    <button class="filter-button" type="button" data-filter="sobremesas" aria-pressed="false">Sobremesas</button>
+                </div>
+
+                <div class="menu-grid" id="menu-grid">
+                    <article class="menu-card menu-card-featured" data-category="principais">
+                        <div class="menu-card-image">
+                            <img src="imagens/01-carne-do-sol.jpg" alt="Carne de sol preparada e servida com ervas frescas">
+                            <span class="card-tag">Favorito da casa</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Carne de sol da casa</h3>
+                                <span class="dish-price">R$ 89,90</span>
+                            </div>
+                            <p>Carne de sol na manteiga de garrafa, aipim, farofa da casa e vinagrete.</p>
+                            <span class="dish-detail">Serve 2 pessoas · Prato para compartilhar</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="principais">
+                        <div class="menu-card-image">
+                            <img src="imagens/02-moqueca-baiana.jpg" alt="Moqueca baiana em panela de barro com acompanhamentos">
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Moqueca da Bahia</h3>
+                                <span class="dish-price">R$ 78,00</span>
+                            </div>
+                            <p>Peixe ao molho de leite de coco, dendê, pimentões e coentro.</p>
+                            <span class="dish-detail">Acompanha arroz e farofa</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="principais">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Bobó de camarão"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Bobó de camarão</h3>
+                                <span class="dish-price">R$ 86,00</span>
+                            </div>
+                            <p>Camarões em creme de aipim com leite de coco e dendê.</p>
+                            <span class="dish-detail">Acompanha arroz branco</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="petiscos">
+                        <div class="menu-card-image">
+                            <img src="imagens/03-cubos-de-tapioca.jpg" alt="Cubos de tapioca crocante">
+                        </div>
+                        
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Cubos de tapioca</h3>
+                                <span class="dish-price">R$ 28,00</span>
+                            </div>
+                            <p>Crocante por fora, macio por dentro, com geleia agridoce da casa.</p>
+                            <span class="dish-detail">Porção com 8 unidades</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="petiscos">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Bolinho de carne de sol"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Bolinho de carne de sol</h3>
+                                <span class="dish-price">R$ 34,00</span>
+                            </div>
+                            <p>Bolinhos de aipim recheados com carne de sol desfiada.</p>
+                            <span class="dish-detail">Porção com 8 unidades</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="petiscos">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Mini acarajé"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Mini acarajé</h3>
+                                <span class="dish-price">R$ 32,00</span>
+                            </div>
+                            <p>Acarajé em tamanho petisco, com vatapá, vinagrete e camarão seco.</p>
+                            <span class="dish-detail">Porção com 6 unidades</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="acompanhamentos">
+                        <div class="menu-card-image">
+                            <img src="imagens/04-aipin-na-manteiga.jpg" alt="Aipim macio e dourado na manteiga">
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Aipim na manteiga</h3>
+                                <span class="dish-price">R$ 19,00</span>
+                            </div>
+                            <p>Aipim macio, dourado na manteiga de garrafa e finalizado com ervas.</p>
+                            <span class="dish-detail">Acompanhamento individual</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="acompanhamentos">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Farofa da casa"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Farofa da casa</h3>
+                                <span class="dish-price">R$ 14,00</span>
+                            </div>
+                            <p>Farofa crocante na manteiga de garrafa com cebola dourada.</p>
+                            <span class="dish-detail">Porção individual</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="acompanhamentos">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Vatapá"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Vatapá</h3>
+                                <span class="dish-price">R$ 22,00</span>
+                            </div>
+                            <p>Creme baiano de pão, leite de coco, amendoim, castanha, camarão seco e dendê.</p>
+                            <span class="dish-detail">Porção individual</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="drinks">
+                        <div class="menu-card-image">
+                            <img src="imagens/05-caipirinha-de-limao.jpg" alt="Caipirinha, cachaça e limão fresco">
+                            <span class="card-tag card-tag-green">Drink da casa</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Caipirinha de limão</h3>
+                                <span class="dish-price">R$ 20,00</span>
+                            </div>
+                            <p>Cachaça, limão fresco, açúcar e bastante gelo.</p>
+                            <span class="dish-detail">Contém álcool · 18+</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="drinks">
+                        <div class="menu-card-image">
+                            <img src="imagens/06-suco-de-caja.jpg" alt="Suco natural de cajá">
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Suco natural de cajá</h3>
+                                <span class="dish-price">R$ 12,00</span>
+                            </div>
+                            <p>Fruta tropical, sabor marcante e refrescância a cada gole.</p>
+                            <span class="dish-detail">Consulte outras frutas disponíveis</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="drinks">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Soda de maracujá com hortelã"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Soda de maracujá com hortelã</h3>
+                                <span class="dish-price">R$ 16,00</span>
+                            </div>
+                            <p>Maracujá, hortelã, água com gás e gelo.</p>
+                            <span class="dish-detail">Sem álcool</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="drinks">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Caipirinha de cajá"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Caipirinha de cajá</h3>
+                                <span class="dish-price">R$ 22,00</span>
+                            </div>
+                            <p>Cachaça, polpa de cajá, açúcar e bastante gelo.</p>
+                            <span class="dish-detail">Contém álcool · 18+</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="bebidas">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Coca-Cola"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Coca-Cola</h3>
+                                <span class="dish-price">R$ 7,00</span>
+                            </div>
+                            <p>Lata de 350 ml, servida gelada.</p>
+                            <span class="dish-detail">Bebida sem álcool</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="bebidas">
+                        <div class="menu-card-image">
+                            <img src="imagens/07-cerveja-itaipava.jpg" alt="Cerveja itaipava de 600 ml">
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Cerveja Itaipava</h3>
+                                <span class="dish-price">R$ 10,00</span>
+                            </div>
+                            <p>Garrafa de 600 ml</p>
+                            <span class="dish-detail">Bebida alcoólica · 18+</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="bebidas">
+                        <div class="menu-card-image">
+                            <img src="imagens/08-cerveja-heineken.jpg" alt="Cerveja heineken de 600 ml">
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Cerveja Heineken</h3>
+                                <span class="dish-price">R$ 15,00</span>
+                            </div>
+                            <p>Garrafa de 600 ml</p>
+                            <span class="dish-detail">Bebida alcoólica · 18+</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="sobremesas">
+                        <div class="menu-card-image">
+                            <img src="imagens/09-cocada-cremosa.jpg" alt="Cocada cremosa de coco">
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Cocada cremosa</h3>
+                                <span class="dish-price">R$ 16,00</span>
+                            </div>
+                            <p>Doce de coco com textura macia e sabor de tradição.</p>
+                            <span class="dish-detail">Uma finalização bem brasileira</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="sobremesas">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Quindim"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Quindim</h3>
+                                <span class="dish-price">R$ 14,00</span>
+                            </div>
+                            <p>Doce de gema e coco, com brilho e textura macia.</p>
+                            <span class="dish-detail">Porção individual</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="sobremesas">
+                        <div class="menu-card-image menu-card-placeholder">
+                            <!-- Adicione a foto aqui: <img src="imagens/NOME-DA-FOTO.jpg" alt="Pudim de tapioca"> e apague o span -->
+                            <span>Foto em breve</span>
+                        </div>
+
+                        <div class="menu-card-content">
+                            <div class="dish-title-row">
+                                <h3>Pudim de tapioca</h3>
+                                <span class="dish-price">R$ 18,00</span>
+                            </div>
+                            <p>Pudim cremoso de tapioca com calda de coco.</p>
+                            <span class="dish-detail">Porção individual</span>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="menu-legal">Bebidas alcoólicas destinadas exclusivamente a maiores de 18 anos. Beba com moderação.</p>
+            </div>
+        </section>
+
+        <section class="pairing-section section-wrap" aria-labelledby="pairing-title">
+            <div class="pairing-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> UMA BOA ESCOLHA PUXA OUTRA</p>
+                <h2 id="pairing-title">Complete a mesa. <em>Alongue o encontro.</em></h2>
+                <p>Seu prato favorito fica ainda melhor com um acompanhamento caprichado e uma bebida bem escolhida.</p>
+                <a href="#cardapio" class="text-link">Explore todas as opções <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="pairing-suggestions">
+                <article class="suggestion suggestion-side">
+                    <span class="suggestion-number">01 / ACOMPANHE</span>
+                    <div>
+                        <h3>Farofa da casa</h3>
+                        <p>O toque crocante que pede mais uma garfada.</p>
+                    </div>
+                    <span class="suggestion-symbol" aria-hidden="true">✳</span>
+                </article>
+
+                <article class="suggestion suggestion-drink">
+                    <span class="suggestion-number">02 / BRINDE</span>
+                    <div>
+                        <h3>Caipirinha de cajá</h3>
+                        <p>Uma combinação tropical para acompanhar a conversa.</p>
+                        <span class="suggestion-symbol" aria-hidden="true">✳</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="story-section" id="nossa-cozinha" aria-labelledby="story-title">
+            <div class="story-image">
+                <img src="imagens/02-A-moqueca-baiana.jpg" alt="Moqueca baiana servida em panela de barro com acompanhamentos tradicionais">
+                <span class="story-image-label">Sabor que aproxima.</span>
+            </div>
+
+            <div class="story-copy">
+                <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> NOSSA COZINHA</p>
+                <h2 id="story-title">Da nossa terra, <em>para a sua mesa.</em></h2>
+                <p>A Bahia inspira cada detalhe do Sol de Dendê. Valorizamos ingredientes, receitas regionais e aquela mesa farta que convida todo mundo a chegar mais perto.</p>
+                <div class="story-values">
+                    <div>
+                        <strong>01</strong><span>Sabores com identidade</span>
+                    </div>
+
+                    <div>
+                        <strong>02</strong><span>Pratos para compartilhar</span>
+                    </div>
+
+                    <div>
+                        <strong>03</strong><span>Um motivo para voltar</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="visit-section section-wrap" id="visite" aria-labelledby="visit-title">
+            <div class="visit-card">
+                <div class="visit-copy">
+                    <p class="eyebrow"><span class="eyebrow-line"></span> SUA PRÓXIMA PARADA</p>
+                    <h2 id="visit-title">A gente espera por você <em>na Barra.</em></h2>
+                    <p>Venha aproveitar uma boa refeição, pedir aquele acompanhamento extra e brindar aos bons momentos.</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Barra%2C+Salvador%2C+Bahia" class="button button-primary" target="_blank" rel="noopener noreferrer">Ver região no mapa <span aria-hidden="true">↗</span></a>
+                </div>
+
+                <div class="visit-details">
+                    <div class="visit-detail-item">
+                        <span class="visit-icon" aria-hidden="true">⌖</span>
+                        <div>
+                            <strong>Onde estamos</strong><p>Barra · Salvador, Bahia</p>
+                        </div>
+                    </div>
+
+                    <div class="visit-detail-item">
+                        <span class="visit-icon" aria-hidden="true">◷</span>
+                        <div>
+                            <strong>Atendimento</strong><dl class="hours-list">
+                                <dt>Segunda-feira</dt>
+                                <dd>12:00–22:00</dd>
+                                <dt>Terça-feira</dt>
+                                <dd>12:00–22:00</dd>
+                                <dt>Quarta-feira</dt>
+                                <dd>12:00–22:00</dd>
+                                <dt>Quinta-feira</dt>
+                                <dd>12:00–22:00</dd>
+                                <dt>Sexta-feira</dt>
+                                <dd>12:00–23:00</dd>
+                                <dt>Sábado</dt>
+                                <dd>12:00–23:00</dd>
+                                <dt>Domingo</dt>
+                                <dd>12:00–18:00</dd>
+                            </dl>
+                        </div>
+                    </div>
+
+                    <div class="visit-detail-item">
+                        <span class="visit-icon" aria-hidden="true">♡</span>
+                        <div>
+                            <strong>Como aproveitar</strong><p>Atendimento presencial. Não trabalhamos com delivery.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="social-section section-wrap" id="redes-sociais" aria-labelledby="social-title">
+            <p class="eyebrow"><span class="eyebrow-line"></span> REDES SOCIAIS</p>
+            <h2 id="social-title">Acompanhe a gente <em>no Instagram.</em></h2>
+            <p>Veja nossos pratos, novidades e bastidores.</p>
+            <!-- Troque pelo endereço do perfil do restaurante -->
+            <a class="button button-primary" href="https://www.instagram.com/SEU_PERFIL" target="_blank" rel="noopener noreferrer">Seguir no Instagram <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-main section-wrap">
+            <a href="#inicio" class="brand brand-footer" aria-label="Sol de Dendê — voltar ao início">
+                <span class="brand-symbol" aria-hidden="true">
+                    <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="8" fill="currentColor"/><path d="M24 3v7M24 38v7M3 24h7M38 24h7M9.15 9.15l5 5m19.7 19.7 5 5m0-29.7-5 5m-19.7 19.7-5 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+                </span>
+                <span class="brand-copy">
+                    <strong>Sol de Dendê</strong><small>Cozinha da Bahia</small>
+                </span>
+            </a>
+            <p>Comida boa, conversa boa<br>e Bahia em cada detalhe.</p>
+            <a href="#inicio" class="footer-top">Voltar ao topo ↑</a>
+        </div>
+
+        <div class="footer-bottom section-wrap">
+            <span>Projeto desenvolvido por Samuel Longuinho.</span>
+            <span>Sol de Dendê © <span id="current-year">2026</span></span>
+        </div>
+    </footer>
+</body>
+</html>
